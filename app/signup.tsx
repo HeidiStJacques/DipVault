@@ -44,10 +44,12 @@ export default function SignupScreen() {
   const [appleAvailable, setAppleAvailable] = useState(false);
 
   useEffect(() => {
-    GoogleSignin.configure({
-      webClientId: GOOGLE_WEB_CLIENT_ID,
-    });
-  }, []);
+  GoogleSignin.configure({
+    webClientId: GOOGLE_WEB_CLIENT_ID,
+    iosClientId:
+      '250963743906-l5ssutnsk4sksgk23i303f2ggkvcl0gc.apps.googleusercontent.com',
+  });
+}, []);
 
   useEffect(() => {
     const checkAppleAvailability = async () => {

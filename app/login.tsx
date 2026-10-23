@@ -50,11 +50,11 @@ export default function LoginScreen() {
   // GOOGLE SIGN-IN SETUP
   // ==========================================================
 
-  useEffect(() => {
-    GoogleSignin.configure({
-      webClientId: GOOGLE_WEB_CLIENT_ID,
-    });
-  }, []);
+  GoogleSignin.configure({
+  webClientId: GOOGLE_WEB_CLIENT_ID,
+  iosClientId:
+    '250963743906-l5ssutnsk4sksgk23i303f2ggkvcl0gc.apps.googleusercontent.com',
+});
 
   // ==========================================================
   // APPLE SIGN-IN AVAILABILITY
