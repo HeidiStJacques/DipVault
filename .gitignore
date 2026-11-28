@@ -49,3 +49,9 @@ app-example
 .vscode
 .idea
 *.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
